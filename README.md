@@ -9,18 +9,6 @@
 
 ---
 
-## Who am I?
-
-An unapologetic vibe coder.
-
-*"BuT wHaT iF tHe AI mAkEs MiStAkEs??"*
-
-What if *you* make mistakes writing code by hand? Dinosaur devs love to cry about it, but vibe coding is just
-delegation. A CEO doesn't write every line either: he picks the people, sets the bar and checks the results.
-Same here. The frontier model writes. I decide what gets built, and nothing ships until it's tested and verified.
-
-> *"Trust the model. Verify the output. Ship before the dinosaurs finish their for-loop."*
-
 ## What I do
 
 ### 🏥 Bilun: the Matrix wants your clinic underbilled
