@@ -34,7 +34,7 @@ it speaks, and a local web UI lets me search and browse my entire timeline — z
 Systematic edge first, opinions later.
 
 I quadrupled the turkish market in raw returns while keeping a 2.9 sharpe in a 1 year period. The repo consists of a regime filter detects the regime of the market, a portfolio engine to run the tests with the exact setup and sizing i want. And signals. Basically the recipebook for equity selection to defeat markets. 
-I am no longer continuing to developing the repo though because of the total crash of turkish markets after the fund crisis. 
+Discontinuied because of the total crash of turkish markets after the fund crisis. 
 
 ## Hackathon record
 
