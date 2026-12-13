@@ -4,7 +4,7 @@
   <a href="https://bilun.tech">bilun.tech</a> ·
   <a href="https://github.com/Safa675/defter">defter</a> ·
   <a href="https://github.com/Safa675/bist-quant">bist-quant</a> ·
-  <a href="https://github.com/Safa675/talp-hackathon-prep">TALP winner</a> ·
+  <a href="https://github.com/Safa675/talp-hackathon-prep">TALP Simulation Hackathon winner</a> ·
   <a href="https://github.com/Safa675/acibadem-project">ACUHIT winner</a>
 </p>
 
